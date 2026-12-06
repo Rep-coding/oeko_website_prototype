@@ -83,9 +83,10 @@ body.ohne-hinweise .klaeren { display: none; }
 .nav-item:hover, .nav summary:hover, .nav-item[aria-current="page"], .nav details[open] > summary, .nav summary.is-current { background: var(--blatt); color: var(--tinte); }
 .nav summary .ob-icon { width: 18px; height: 18px; transition: transform .2s; }
 .nav details[open] summary .ob-icon { transform: rotate(180deg); }
-.nav details { position: relative; }
-.mega { position: absolute; top: calc(100% + 12px); left: 50%; transform: translateX(-50%); width: min(760px, 90vw); padding: var(--space-5); display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-2) var(--space-5); background: var(--weiss); border: 1px solid var(--linie); border-radius: var(--radius-md); box-shadow: var(--schatten-hover); }
-.mega--3 { grid-template-columns: repeat(3, 1fr); width: min(980px, 94vw); }
+.site-header .wrap { position: relative; }
+.nav details { position: static; }
+.mega { position: absolute; top: calc(100% - 4px); left: 50%; transform: translateX(-50%); width: min(760px, calc(100% - 2 * var(--rand))); max-height: calc(100vh - 140px); overflow-y: auto; padding: var(--space-5); display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-2) var(--space-5); background: var(--weiss); border: 1px solid var(--linie); border-radius: var(--radius-md); box-shadow: var(--schatten-hover); }
+.mega--3 { grid-template-columns: repeat(3, 1fr); width: min(1000px, calc(100% - 2 * var(--rand))); }
 .mega a { display: block; padding: 10px 12px; border-radius: 10px; text-decoration: none; color: var(--tinte); }
 .mega a:hover { background: var(--blatt); }
 .mega strong { display: block; font-size: 17px; line-height: 24px; }
