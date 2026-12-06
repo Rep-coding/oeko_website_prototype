@@ -202,7 +202,7 @@ figure { margin: 0; }
 .steps li:last-child::after { display: none; }
 .steps strong { display: block; font-size: 19px; line-height: 28px; }
 .steps span { color: var(--tinte-2); font-size: 17px; line-height: 26px; }
-.aside-box { position: sticky; top: 104px; display: grid; gap: var(--space-3); padding: var(--space-5); background: var(--weiss); border: 1px solid var(--linie); border-radius: var(--radius-md); box-shadow: var(--schatten-karte); font-size: 16px; line-height: 24px; }
+.aside-box { position: sticky; top: 104px; align-self: start; align-content: start; display: grid; gap: var(--space-3); padding: var(--space-5); background: var(--weiss); border: 1px solid var(--linie); border-radius: var(--radius-md); box-shadow: var(--schatten-karte); font-size: 16px; line-height: 24px; }
 .aside-box h2 { font-size: 22px; line-height: 28px; }
 .aside-box .tel-gross { font: 700 26px/32px var(--font-display); color: var(--tinte); text-decoration: none; }
 .aside-box .zeile { display: flex; gap: 10px; align-items: flex-start; color: var(--tinte-2); }
