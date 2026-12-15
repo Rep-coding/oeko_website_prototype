@@ -2,7 +2,13 @@
 
 Alle Änderungen am klickbaren Prototyp, neueste zuerst. Zeiten in deutscher Zeit (MEZ).
 
-## 06.12.2026, 12:00 – Aktueller Stand
+## 15.12.2026
+
+- Referenzen, „Presse & Auszeichnungen“: die zwei Zeitungsartikel und die zwei Fosbel-Briefe werden als Scan gezeigt (Vorschau, Klick öffnet die große Ansicht).
+- Fußzeile mit den Bankverbindungen von Fosbel in beiden Briefen abgeschnitten.
+- Titel an die Originale angepasst; Jahr 2009 bei den Artikeln aus dem Text abgeleitet; Klärungspunkt zu Zeitung und Erlaubnis aktualisiert.
+
+## 06.12.2026, 12:00 – Stand
 
 - 19 Seiten laut neuer Sitemap: Startseite, Leistungsübersicht, 12 Leistungsseiten, Referenzen mit Presse, Kontakt, Impressum, Datenschutz, Anfrage gesendet.
 - Bereich „Kurier & Zustellung“ in der Reihenfolge Kurierfahrten, Fahrradkurier, Autokurier, Einschreiben, Apothekendienst, Postfachleerung, Werbeflächen.
